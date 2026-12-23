@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# SwiftPM / Xcode build output
+.build/
+build/
+DerivedData/
+.dd/
+.swiftpm/
+graphify-out/
+
+# Xcode user-specific / machine-specific
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+
+# Local logs and junk
+*.log
+*.swp
+*~
+
+# Distribution artifacts and signing material (never commit)
+*.ipa
+*.xcarchive/
+*.mobileprovision
+*.p8
+*.p12
+*.cer
+.env
+.env.*
+ota/

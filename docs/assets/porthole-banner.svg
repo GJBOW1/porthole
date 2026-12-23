@@ -1,0 +1,525 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="portholeTitle portholeDesc">
+  <title id="portholeTitle">Porthole — Post-Quantum Mac Remote Desktop for iPhone and iPad</title>
+  <desc id="portholeDesc">Your Mac displays on top, a fused 120 Hz Mac keyboard and multi-touch trackpad below, encrypted end-to-end with hybrid post-quantum keys.</desc>
+
+  <defs>
+    <!-- Outer card clip -->
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1280" height="420" rx="26" />
+    </clipPath>
+
+    <!-- Porthole optical glass aperture clip -->
+    <clipPath id="glassClip">
+      <circle cx="836" cy="210" r="112" />
+    </clipPath>
+
+    <!-- iPhone screen clip -->
+    <clipPath id="phoneScreenClip">
+      <rect x="1040" y="50" width="164" height="320" rx="22" />
+    </clipPath>
+
+    <!-- Background gradients -->
+    <linearGradient id="hullBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050B16" />
+      <stop offset="48%" stop-color="#09172C" />
+      <stop offset="100%" stop-color="#06101F" />
+    </linearGradient>
+
+    <radialGradient id="portholeAura" cx="66%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#1E6BFF" stop-opacity="0.28" />
+      <stop offset="45%" stop-color="#0EA5E9" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#050B16" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="phoneAura" cx="88%" cy="54%" r="30%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#050B16" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.55" />
+      <stop offset="35%" stop-color="#1E293B" stop-opacity="0.7" />
+      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.9" />
+    </linearGradient>
+
+    <!-- Wordmark & badge gradients -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#E2F1FF" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+
+    <linearGradient id="chipBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11233F" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0A1629" stop-opacity="0.92" />
+    </linearGradient>
+
+    <linearGradient id="chipStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0.55" />
+    </linearGradient>
+
+    <!-- Machined porthole titanium/steel bezel gradients -->
+    <linearGradient id="bezelOuter" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#E2ECF7" />
+      <stop offset="28%" stop-color="#93A8C1" />
+      <stop offset="62%" stop-color="#4A607A" />
+      <stop offset="88%" stop-color="#7E95B0" />
+      <stop offset="100%" stop-color="#C4D4E6" />
+    </linearGradient>
+
+    <linearGradient id="bezelTrack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2F45" />
+      <stop offset="50%" stop-color="#2E435E" />
+      <stop offset="100%" stop-color="#152233" />
+    </linearGradient>
+
+    <linearGradient id="bezelInnerRim" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.85" />
+    </linearGradient>
+
+    <radialGradient id="boltGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F1F5F9" />
+      <stop offset="55%" stop-color="#64748B" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </radialGradient>
+
+    <!-- Porthole interior sea/sky & screen gradients -->
+    <linearGradient id="glassSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#071936" />
+      <stop offset="58%" stop-color="#0E3466" />
+      <stop offset="60%" stop-color="#092347" />
+      <stop offset="100%" stop-color="#041024" />
+    </linearGradient>
+
+    <linearGradient id="macScreenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F294A" />
+      <stop offset="50%" stop-color="#123866" />
+      <stop offset="100%" stop-color="#0B1D36" />
+    </linearGradient>
+
+    <linearGradient id="pqLinkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.95" />
+    </linearGradient>
+
+    <!-- iPhone frame & deck gradients -->
+    <linearGradient id="phoneFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748B" />
+      <stop offset="35%" stop-color="#334155" />
+      <stop offset="70%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+
+    <linearGradient id="keyDeckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B1322" />
+      <stop offset="100%" stop-color="#070C17" />
+    </linearGradient>
+
+    <radialGradient id="glideRipple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Drop shadows & glow filters -->
+    <filter id="heavyShadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#00040A" flood-opacity="0.72" />
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Subtle background grid pattern -->
+    <pattern id="navGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base nautical midnight background -->
+    <rect width="1280" height="420" fill="url(#hullBg)" />
+    <rect width="1280" height="420" fill="url(#portholeAura)" />
+    <rect width="1280" height="420" fill="url(#phoneAura)" />
+    <rect width="1280" height="420" fill="url(#navGrid)" />
+
+    <!-- Subtle sonar / radar range arcs centered on the porthole -->
+    <g fill="none" stroke="#38BDF8" stroke-opacity="0.08" stroke-dasharray="4 8">
+      <circle cx="836" cy="210" r="186" />
+      <circle cx="836" cy="210" r="236" />
+      <circle cx="836" cy="210" r="292" stroke-opacity="0.045" />
+    </g>
+    <line x1="610" y1="210" x2="1050" y2="210" stroke="#38BDF8" stroke-opacity="0.06" />
+    <line x1="836" y1="16" x2="836" y2="404" stroke="#38BDF8" stroke-opacity="0.06" />
+
+    <!-- =================================================================== -->
+    <!-- LEFT COLUMN: BRANDING, VALUE PROPOSITION & ARCHITECTURE PILLS       -->
+    <!-- =================================================================== -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif">
+
+      <!-- Eyebrow status pill -->
+      <rect x="60" y="48" width="354" height="30" rx="15" fill="#0B1D36" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+      <circle cx="78" cy="63" r="4.5" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <text x="93" y="67.5" fill="#BAE6FD" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.9">PORTHOLE WIRE v1 · SWIFT 6 · ZERO RELAYS</text>
+
+      <!-- Main Wordmark -->
+      <text x="58" y="149" fill="url(#titleGrad)" font-size="72" font-weight="800" letter-spacing="-2.2">Porthole</text>
+
+      <!-- Version badge next to wordmark -->
+      <rect x="348" y="111" width="66" height="28" rx="14" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2" />
+      <text x="381" y="129.5" text-anchor="middle" fill="#7DD3FC" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="13" font-weight="700">v0.2</text>
+
+      <!-- Subtitle / 2-line pitch -->
+      <text x="60" y="191" fill="#BDD3EE" font-size="18.5" font-weight="400" letter-spacing="-0.1">
+        Your Mac displays on top. A fused <tspan fill="#F8FAFC" font-weight="600">120 Hz Mac keyboard</tspan>
+      </text>
+      <text x="60" y="218" fill="#BDD3EE" font-size="18.5" font-weight="400" letter-spacing="-0.1">
+        and <tspan fill="#F8FAFC" font-weight="600">multi-touch trackpad</tspan> below — post-quantum end to end.
+      </text>
+
+      <!-- 2x2 Feature Architecture Pills -->
+      <!-- Chip 1: Post-Quantum Crypto -->
+      <g transform="translate(60, 248)">
+        <rect width="272" height="40" rx="11" fill="url(#chipBg)" stroke="url(#chipStroke)" stroke-width="1" />
+        <rect x="12" y="10" width="20" height="20" rx="6" fill="#0EA5E9" fill-opacity="0.18" />
+        <!-- Lock icon -->
+        <path d="M19 19V16.8C19 15.25 20.34 14 22 14C23.66 14 25 15.25 25 16.8V19" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" />
+        <rect x="17.5" y="19" width="9" height="7" rx="2" fill="#38BDF8" />
+        <text x="41" y="24.5" fill="#E2E8F0" font-size="13.5" font-weight="600">X-Wing KEM + ML-DSA-65</text>
+      </g>
+
+      <!-- Chip 2: 120 Hz Predicted Trackpad -->
+      <g transform="translate(344, 248)">
+        <rect width="262" height="40" rx="11" fill="url(#chipBg)" stroke="url(#chipStroke)" stroke-width="1" />
+        <rect x="12" y="10" width="20" height="20" rx="6" fill="#34D399" fill-opacity="0.16" />
+        <!-- Pointer arrow icon -->
+        <path d="M19 14.5L26.5 20.5L22.5 21.3L24 25.2L22.3 25.9L20.8 22L18.5 24.2Z" fill="#34D399" />
+        <text x="41" y="24.5" fill="#E2E8F0" font-size="13.5" font-weight="600">120 Hz Predicted Cursor</text>
+      </g>
+
+      <!-- Chip 3: Multi-Monitor + App Follow -->
+      <g transform="translate(60, 298)">
+        <rect width="272" height="40" rx="11" fill="url(#chipBg)" stroke="url(#chipStroke)" stroke-width="1" />
+        <rect x="12" y="10" width="20" height="20" rx="6" fill="#818CF8" fill-opacity="0.2" />
+        <!-- Dual display icon -->
+        <rect x="15.5" y="14.5" width="9" height="6.5" rx="1.3" fill="none" stroke="#A5B4FC" stroke-width="1.4" />
+        <rect x="20" y="18.5" width="8.5" height="6.5" rx="1.3" fill="#0D1D35" stroke="#38BDF8" stroke-width="1.4" />
+        <text x="41" y="24.5" fill="#E2E8F0" font-size="13.5" font-weight="600">Multi-Monitor + App Follow</text>
+      </g>
+
+      <!-- Chip 4: Tailscale & Local Bonjour -->
+      <g transform="translate(344, 298)">
+        <rect width="262" height="40" rx="11" fill="url(#chipBg)" stroke="url(#chipStroke)" stroke-width="1" />
+        <rect x="12" y="10" width="20" height="20" rx="6" fill="#22D3EE" fill-opacity="0.16" />
+        <!-- Mesh nodes icon -->
+        <circle cx="18.5" cy="17" r="2" fill="#22D3EE" />
+        <circle cx="25.5" cy="17" r="2" fill="#22D3EE" />
+        <circle cx="22" cy="23" r="2" fill="#38BDF8" />
+        <path d="M18.5 17L25.5 17L22 23Z" fill="none" stroke="#22D3EE" stroke-width="1.2" />
+        <text x="41" y="24.5" fill="#E2E8F0" font-size="13.5" font-weight="600">Tailscale-First &amp; Bonjour</text>
+      </g>
+
+      <!-- Telemetry bottom bar -->
+      <text x="60" y="376" fill="#6482A6" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="0.3">
+        iOS 26 · iPadOS 26 · macOS 26   ·   HEVC RealTime   ·   AES-256-GCM Auto-Rekey
+      </text>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- RIGHT HERO ILLUSTRATION: PORTHOLE MULTI-MAC + PQ TUNNEL + iPHONE    -->
+    <!-- =================================================================== -->
+
+    <!-- 1. MACHINED MARITIME PORTHOLE (cx=836, cy=210) -->
+    <g filter="url(#heavyShadow)">
+      <!-- Outer metallic flange -->
+      <circle cx="836" cy="210" r="146" fill="url(#bezelOuter)" />
+      <!-- Dark recessed bolt channel -->
+      <circle cx="836" cy="210" r="133" fill="url(#bezelTrack)" stroke="#0F172A" stroke-width="1.5" />
+      <!-- Inner brushed metallic lip -->
+      <circle cx="836" cy="210" r="118" fill="none" stroke="url(#bezelOuter)" stroke-width="6" />
+      <circle cx="836" cy="210" r="113.5" fill="none" stroke="url(#bezelInnerRim)" stroke-width="2" />
+    </g>
+
+    <!-- 8 Precision Bezel Bolts around r=125.5 -->
+    <g>
+      <!-- Top (0 deg) -->
+      <circle cx="836" cy="84.5" r="5.5" fill="url(#boltGrad)" stroke="#0F172A" stroke-width="1" />
+      <!-- Top-Right (45 deg) -->
+      <circle cx="924.7" cy="121.3" r="5.5" fill="url(#boltGrad)" stroke="#0F172A" stroke-width="1" />
+      <!-- Right (90 deg) -->
+      <circle cx="961.5" cy="210" r="5.5" fill="url(#boltGrad)" stroke="#0F172A" stroke-width="1" />
+      <!-- Bottom-Right (135 deg) -->
+      <circle cx="924.7" cy="298.7" r="5.5" fill="url(#boltGrad)" stroke="#0F172A" stroke-width="1" />
+      <!-- Bottom (180 deg) -->
+      <circle cx="836" cy="335.5" r="5.5" fill="url(#boltGrad)" stroke="#0F172A" stroke-width="1" />
+      <!-- Bottom-Left (225 deg) -->
+      <circle cx="747.3" cy="298.7" r="5.5" fill="url(#boltGrad)" stroke="#0F172A" stroke-width="1" />
+      <!-- Left (270 deg) -->
+      <circle cx="710.5" cy="210" r="5.5" fill="url(#boltGrad)" stroke="#0F172A" stroke-width="1" />
+      <!-- Top-Left (315 deg) -->
+      <circle cx="747.3" cy="121.3" r="5.5" fill="url(#boltGrad)" stroke="#0F172A" stroke-width="1" />
+    </g>
+
+    <!-- Porthole Hinge Ear on Left & Dog-Latch Ear on Top-Right for authentic maritime silhouette -->
+    <rect x="681" y="188" width="14" height="44" rx="5" fill="url(#bezelOuter)" stroke="#1E293B" stroke-width="1.2" />
+
+    <!-- INSIDE PORTHOLE GLASS: 3-DISPLAY MAC WORKSTATION -->
+    <g clip-path="url(#glassClip)">
+      <rect x="720" y="94" width="232" height="232" fill="url(#glassSky)" />
+
+      <!-- Horizon glow line inside glass -->
+      <ellipse cx="836" cy="232" rx="120" ry="26" fill="#38BDF8" fill-opacity="0.16" />
+      <line x1="720" y1="230" x2="952" y2="230" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1" />
+
+      <!-- Left External Monitor (Display 1 - Secondary) -->
+      <g transform="translate(733, 166)">
+        <rect width="54" height="38" rx="4" fill="#0A192F" stroke="#475569" stroke-width="1.3" />
+        <rect x="4" y="5" width="46" height="4" rx="1.5" fill="#1E3A5F" />
+        <rect x="6" y="13" width="26" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.55" />
+        <rect x="6" y="19" width="34" height="3" rx="1.5" fill="#64748B" fill-opacity="0.5" />
+        <rect x="6" y="25" width="20" height="3" rx="1.5" fill="#64748B" fill-opacity="0.4" />
+      </g>
+
+      <!-- Right External Monitor (Display 3 - Secondary) -->
+      <g transform="translate(885, 166)">
+        <rect width="54" height="38" rx="4" fill="#0A192F" stroke="#475569" stroke-width="1.3" />
+        <rect x="4" y="5" width="46" height="4" rx="1.5" fill="#1E3A5F" />
+        <rect x="8" y="13" width="36" height="17" rx="2" fill="#172A46" stroke="#334155" stroke-width="1" />
+        <circle cx="14" cy="21" r="3.5" fill="#818CF8" fill-opacity="0.65" />
+        <rect x="21" y="18" width="18" height="2.5" rx="1" fill="#94A3B8" />
+        <rect x="21" y="23" width="12" height="2.5" rx="1" fill="#64748B" />
+      </g>
+
+      <!-- Center Active Primary Mac Display (Highlighted & Streaming!) -->
+      <g transform="translate(783, 145)">
+        <!-- Active monitor cyan halo -->
+        <rect x="-3" y="-3" width="112" height="76" rx="8" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="2" />
+        <rect width="106" height="70" rx="6" fill="url(#macScreenGrad)" stroke="#38BDF8" stroke-width="1.8" />
+        <!-- macOS menu bar -->
+        <rect x="2" y="2" width="102" height="7" rx="2" fill="#071326" fill-opacity="0.85" />
+        <circle cx="7" cy="5.5" r="1.4" fill="#38BDF8" />
+        <rect x="86" y="4" width="12" height="3" rx="1.5" fill="#34D399" />
+
+        <!-- Active app window inside Mac screen -->
+        <rect x="10" y="14" width="86" height="47" rx="4" fill="#091528" fill-opacity="0.94" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+        <!-- Traffic lights -->
+        <circle cx="16" cy="20" r="2" fill="#FF5F57" />
+        <circle cx="22.5" cy="20" r="2" fill="#FEBC2E" />
+        <circle cx="29" cy="20" r="2" fill="#28C840" />
+        <!-- Code / content bars -->
+        <rect x="16" y="28" width="36" height="3.5" rx="1.5" fill="#38BDF8" />
+        <rect x="16" y="35" width="58" height="3" rx="1.5" fill="#94A3B8" fill-opacity="0.8" />
+        <rect x="16" y="41" width="48" height="3" rx="1.5" fill="#64748B" fill-opacity="0.8" />
+        <rect x="16" y="47" width="66" height="3" rx="1.5" fill="#34D399" fill-opacity="0.75" />
+
+        <!-- MacBook / Studio Stand -->
+        <path d="M44 70 L62 70 L66 78 L40 78 Z" fill="#64748B" />
+        <rect x="34" y="78" width="38" height="3" rx="1.5" fill="#94A3B8" />
+      </g>
+
+      <!-- Active Display Pill inside Porthole -->
+      <rect x="781" y="242" width="110" height="20" rx="10" fill="#071529" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1" />
+      <circle cx="793" cy="252" r="3" fill="#22D3EE" />
+      <text x="802" y="255.5" fill="#E0F2FE" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">DISPLAY 2 · 60fps</text>
+
+      <!-- Curved Optical Glass Specular Highlight -->
+      <path d="M 738 162 A 104 104 0 0 1 924 146 A 118 86 0 0 0 738 162 Z" fill="#FFFFFF" fill-opacity="0.14" />
+      <circle cx="836" cy="210" r="111" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2" />
+    </g>
+
+    <!-- 2. POST-QUANTUM ENCRYPTED STREAM BRIDGE (Mac -> iPhone) -->
+    <g filter="url(#softGlow)">
+      <!-- Upper video stream arc (Mac -> iPhone top screen) -->
+      <path id="videoArc" d="M 892 176 C 952 140, 992 126, 1042 136" fill="none" stroke="url(#pqLinkGrad)" stroke-width="2.6" stroke-dasharray="6 5" />
+      <!-- Lower 120Hz input return arc (iPhone trackpad -> Mac) -->
+      <path id="inputArc" d="M 1042 292 C 992 304, 948 282, 892 212" fill="none" stroke="url(#pqLinkGrad)" stroke-width="2.2" stroke-opacity="0.8" stroke-dasharray="4 5" />
+
+      <!-- Animated photon packet: HEVC video frame -->
+      <circle r="4" fill="#22D3EE" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.2s" repeatCount="indefinite" />
+        <animateMotion dur="2.2s" repeatCount="indefinite" path="M 892 176 C 952 140, 992 126, 1042 136" />
+      </circle>
+      <!-- Animated photon packet: 120Hz HID input -->
+      <circle r="3.5" fill="#34D399" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" repeatCount="indefinite" />
+        <animateMotion dur="1.6s" repeatCount="indefinite" path="M 1042 292 C 992 304, 948 282, 892 212" />
+      </circle>
+    </g>
+
+    <!-- Floating PQ Handshake Callout Pill -->
+    <g transform="translate(910, 344)">
+      <rect width="118" height="24" rx="12" fill="#08182E" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1" />
+      <text x="59" y="15.5" text-anchor="middle" fill="#67E8F9" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700">PQ · AES-256-GCM</text>
+    </g>
+
+    <!-- 3. FOREGROUND iPHONE RUNNING PORTHOLE (x=1032, y=42, w=180, h=336) -->
+    <g filter="url(#heavyShadow)">
+      <!-- Titanium outer chassis -->
+      <rect x="1032" y="42" width="180" height="336" rx="30" fill="url(#phoneFrame)" />
+      <!-- Inner black bezel -->
+      <rect x="1035" y="45" width="174" height="330" rx="27" fill="#030712" />
+    </g>
+
+    <!-- iPhone Screen Contents -->
+    <g clip-path="url(#phoneScreenClip)">
+      <!-- Screen base -->
+      <rect x="1040" y="50" width="164" height="320" fill="#070E1B" />
+
+      <!-- TOP HALF (y=50..198): LIVE MIRRORED MAC DISPLAY -->
+      <rect x="1040" y="50" width="164" height="148" fill="url(#macScreenGrad)" />
+
+      <!-- Dynamic Island -->
+      <rect x="1097" y="56" width="50" height="12" rx="6" fill="#020617" />
+      <circle cx="1138" cy="62" r="2.3" fill="#0EA5E9" fill-opacity="0.45" />
+
+      <!-- Mirrored Mac window inside iPhone top pane -->
+      <g transform="translate(1050, 78)">
+        <rect width="144" height="106" rx="7" fill="#091528" fill-opacity="0.94" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.1" />
+        <!-- Window title bar + traffic lights -->
+        <circle cx="10" cy="10" r="2.5" fill="#FF5F57" />
+        <circle cx="18" cy="10" r="2.5" fill="#FEBC2E" />
+        <circle cx="26" cy="10" r="2.5" fill="#28C840" />
+        <rect x="48" y="8" width="48" height="4" rx="2" fill="#334155" />
+
+        <!-- Mirrored code & UI blocks -->
+        <rect x="12" y="24" width="56" height="4.5" rx="2" fill="#38BDF8" />
+        <rect x="12" y="34" width="102" height="4" rx="2" fill="#94A3B8" fill-opacity="0.85" />
+        <rect x="12" y="43" width="84" height="4" rx="2" fill="#64748B" fill-opacity="0.8" />
+        <rect x="12" y="52" width="114" height="4" rx="2" fill="#34D399" fill-opacity="0.8" />
+        <rect x="12" y="65" width="74" height="28" rx="5" fill="#0F2442" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="20" y="73" width="42" height="4" rx="2" fill="#7DD3FC" />
+        <rect x="20" y="81" width="54" height="3.5" rx="1.7" fill="#64748B" />
+
+        <!-- Crisp 120 Hz Predicted Local Cursor + Motion Trail -->
+        <path d="M 88 86 Q 100 72 110 60" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4" />
+        <g transform="translate(108, 55)">
+          <path d="M0 0 L0 15 L4.2 11.4 L7.2 17.5 L9.8 16.3 L6.8 10.2 L12 10.2 Z" fill="#FFFFFF" stroke="#020617" stroke-width="1.2" stroke-linejoin="round" />
+        </g>
+      </g>
+
+      <!-- MIDDLE HINGE (y=198..220): COMMAND BAR (Traffic Lights + Monitor Switcher + App Pills) -->
+      <rect x="1040" y="198" width="164" height="22" fill="#0D1829" />
+      <line x1="1040" y1="198" x2="1204" y2="198" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" />
+      <line x1="1040" y1="220" x2="1204" y2="220" stroke="#1E293B" stroke-width="1" />
+
+      <!-- Command bar traffic lights -->
+      <circle cx="1049" cy="209" r="2.6" fill="#FF5F57" />
+      <circle cx="1057" cy="209" r="2.6" fill="#FEBC2E" />
+      <circle cx="1065" cy="209" r="2.6" fill="#28C840" />
+
+      <!-- Monitor switcher chip -->
+      <rect x="1074" y="202.5" width="42" height="13" rx="6.5" fill="#0EA5E9" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="0.9" />
+      <text x="1095" y="211.5" text-anchor="middle" fill="#BAE6FD" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="7.2" font-weight="700">Disp 2</text>
+
+      <!-- App follow pills -->
+      <rect x="1120" y="202.5" width="38" height="13" rx="6.5" fill="#1E293B" stroke="#475569" stroke-width="0.8" />
+      <text x="1139" y="211.5" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="7" font-weight="600">Xcode</text>
+
+      <rect x="1162" y="202.5" width="36" height="13" rx="6.5" fill="#1E293B" stroke="#475569" stroke-width="0.8" />
+      <text x="1180" y="211.5" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="7" font-weight="600">Term</text>
+
+      <!-- BOTTOM HALF (y=220..370): FUSED MAC KEYBOARD + TRACKPAD SURFACE -->
+      <rect x="1040" y="220" width="164" height="150" fill="url(#keyDeckGrad)" />
+
+      <!-- Concentric Rounded Mac Key Rows (faded slightly in center where finger glides) -->
+      <!-- Row 1: esc + function/number keys -->
+      <g fill="#172336" stroke="#293B56" stroke-width="0.8">
+        <rect x="1045" y="227" width="18" height="14" rx="3.5" />
+        <rect x="1066" y="227" width="13" height="14" rx="3.5" />
+        <rect x="1082" y="227" width="13" height="14" rx="3.5" />
+        <rect x="1098" y="227" width="13" height="14" rx="3.5" />
+        <rect x="1114" y="227" width="13" height="14" rx="3.5" />
+        <rect x="1130" y="227" width="13" height="14" rx="3.5" />
+        <rect x="1146" y="227" width="13" height="14" rx="3.5" />
+        <rect x="1162" y="227" width="13" height="14" rx="3.5" />
+        <rect x="1178" y="227" width="21" height="14" rx="3.5" />
+      </g>
+      <text x="1054" y="236.5" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="6.5" font-weight="600">esc</text>
+
+      <!-- Row 2: QWERTY -->
+      <g fill="#162235" stroke="#293B56" stroke-width="0.8" opacity="0.82">
+        <rect x="1045" y="245" width="14" height="17" rx="3.5" />
+        <rect x="1062" y="245" width="14" height="17" rx="3.5" />
+        <rect x="1079" y="245" width="14" height="17" rx="3.5" />
+        <rect x="1096" y="245" width="14" height="17" rx="3.5" />
+        <rect x="1113" y="245" width="14" height="17" rx="3.5" />
+        <rect x="1130" y="245" width="14" height="17" rx="3.5" />
+        <rect x="1147" y="245" width="14" height="17" rx="3.5" />
+        <rect x="1164" y="245" width="14" height="17" rx="3.5" />
+        <rect x="1181" y="245" width="18" height="17" rx="3.5" />
+      </g>
+
+      <!-- Row 3: Home row (faded under active trackpad touch zone) -->
+      <g fill="#152033" stroke="#293B56" stroke-width="0.8" opacity="0.58">
+        <rect x="1048" y="266" width="14" height="17" rx="3.5" />
+        <rect x="1065" y="266" width="14" height="17" rx="3.5" />
+        <rect x="1082" y="266" width="14" height="17" rx="3.5" />
+        <rect x="1099" y="266" width="14" height="17" rx="3.5" />
+        <rect x="1116" y="266" width="14" height="17" rx="3.5" />
+        <rect x="1133" y="266" width="14" height="17" rx="3.5" />
+        <rect x="1150" y="266" width="14" height="17" rx="3.5" />
+        <rect x="1167" y="266" width="32" height="17" rx="3.5" />
+      </g>
+
+      <!-- Row 4: Shift + ZXCV -->
+      <g fill="#162235" stroke="#293B56" stroke-width="0.8" opacity="0.76">
+        <rect x="1045" y="287" width="21" height="17" rx="3.5" />
+        <rect x="1069" y="287" width="14" height="17" rx="3.5" />
+        <rect x="1086" y="287" width="14" height="17" rx="3.5" />
+        <rect x="1103" y="287" width="14" height="17" rx="3.5" />
+        <rect x="1120" y="287" width="14" height="17" rx="3.5" />
+        <rect x="1137" y="287" width="14" height="17" rx="3.5" />
+        <rect x="1154" y="287" width="14" height="17" rx="3.5" />
+        <rect x="1171" y="287" width="28" height="17" rx="3.5" />
+      </g>
+
+      <!-- Row 5: fn ⌃ ⌥ ⌘ [ Spacebar ] ⌘ Mic Arrows -->
+      <g fill="#18263B" stroke="#314766" stroke-width="0.85">
+        <rect x="1045" y="308" width="15" height="18" rx="3.5" />
+        <rect x="1063" y="308" width="15" height="18" rx="3.5" />
+        <!-- Latched Command key -->
+        <rect x="1081" y="308" width="18" height="18" rx="3.5" fill="#0EA5E9" fill-opacity="0.28" stroke="#38BDF8" />
+        <!-- Spacebar -->
+        <rect x="1102" y="308" width="54" height="18" rx="4" />
+        <!-- On-device Dictation Green Mic Key -->
+        <rect x="1159" y="308" width="17" height="18" rx="3.5" fill="#064E3B" stroke="#34D399" stroke-width="0.9" />
+        <circle cx="1167.5" cy="316" r="2.3" fill="#34D399" />
+        <path d="M1164.5 318.5 A3 3 0 0 0 1170.5 318.5" fill="none" stroke="#34D399" stroke-width="1" />
+        <!-- Arrow cluster -->
+        <rect x="1179" y="308" width="20" height="18" rx="3.5" />
+      </g>
+      <text x="1052.5" y="319.5" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="6.5">fn</text>
+      <text x="1070.5" y="319.5" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="7">⌥</text>
+      <text x="1090" y="319.5" text-anchor="middle" fill="#E0F2FE" font-family="-apple-system, sans-serif" font-size="7.5" font-weight="700">⌘</text>
+      <text x="1189" y="319.5" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="6.8">◀▲▶</text>
+
+      <!-- Trackpad Finger-Glide Luminous Ripple Overlay across the Keys -->
+      <circle cx="1132" cy="274" r="36" fill="url(#glideRipple)" />
+      <path d="M 1094 294 Q 1114 282 1132 274" fill="none" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="1132" cy="274" r="7.5" fill="#22D3EE" fill-opacity="0.28" stroke="#67E8F9" stroke-width="1.5">
+        <animate attributeName="r" values="6.5;10;6.5" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1132" cy="274" r="3" fill="#ECFEFF" />
+
+      <!-- Mini label at bottom of deck -->
+      <text x="1122" y="346" text-anchor="middle" fill="#7DD3FC" font-family="'SF Mono', ui-monospace, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" letter-spacing="0.5">KEYS + 120Hz TRACKPAD</text>
+
+      <!-- iOS Home Indicator -->
+      <rect x="1096" y="361" width="52" height="3.5" rx="1.75" fill="#475569" />
+    </g>
+
+    <!-- Outer card specular border -->
+    <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="25.25" fill="none" stroke="url(#cardBorder)" stroke-width="1.5" />
+  </g>
+</svg>
